@@ -29,7 +29,7 @@ try:
 
     confirmation_msg = wait.until(EC.visibility_of_element_located((By.CLASS_NAME, "complete-header"))).text
 
-    if confirmation_msg == "Thasnk you for your order!":
+    if confirmation_msg == "Thank you for your order!":
         print(f"WEEK 3 CAPSTONE PASSED: Full E2E Checkout verified successfully!")
     else:
         print(f"WEEK 3 CPASTONE FAILED: Unexpected message '{confirmation_msg}'")
